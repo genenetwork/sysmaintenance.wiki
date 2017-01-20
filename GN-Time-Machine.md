@@ -1,6 +1,7 @@
 http://artemis.uthsc.edu/
 
-# grep -R "PythonInterpreter" gn_web_*/web/webqtl/.htaccess
+grep -R "PythonInterpreter" gn_web_*/web/webqtl/.htaccess
+
 gn_web_20090304/web/webqtl/.htaccess:PythonInterpreter Artemis20090304
 gn_web_20091225/web/webqtl/.htaccess:PythonInterpreter Artemis20091225
 gn_web_20100810/web/webqtl/.htaccess:PythonInterpreter Artemis20100810
